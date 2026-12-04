@@ -46,6 +46,7 @@ export const resourcesNav: NavItem[] = [
 
 export const primaryNav: NavItem[] = [
   { label: "Home", href: "/" },
+  { label: "Specialties", href: "/specialties" },
   { label: "About", href: "/about" },
   { label: "Services", href: "/services", hasDropdown: true, dropdown: servicesNav },
   { label: "Resources", href: "/resources", hasDropdown: true, dropdown: resourcesNav },
